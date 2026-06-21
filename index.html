@@ -1,0 +1,1048 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="王晓燕——15年以上汽车数字媒介营销经验，专注汽车媒介策略、整合营销与全链路转化。">
+  <title>王晓燕｜汽车数字营销策略负责人</title>
+  <style>
+    :root {
+      --navy-950: #031b30;
+      --navy-900: #062746;
+      --navy-800: #0b3559;
+      --gold: #c99a4a;
+      --gold-light: #dfbd7f;
+      --ink: #102a43;
+      --muted: #5d6b78;
+      --line: #dfe5ea;
+      --soft: #f4f6f8;
+      --white: #ffffff;
+      --page: 1180px;
+      --shadow: 0 24px 70px rgba(5, 31, 55, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #e9edf1;
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .resume {
+      width: min(var(--page), calc(100% - 40px));
+      margin: 40px auto;
+      overflow: hidden;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 520px;
+      display: grid;
+      grid-template-columns: 58% 42%;
+      color: var(--white);
+      background: var(--navy-900);
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 42% 0 0;
+      z-index: -1;
+      background:
+        linear-gradient(130deg, rgba(255, 255, 255, 0.025), transparent 58%),
+        radial-gradient(circle at 18% 18%, rgba(93, 140, 179, 0.2), transparent 34%);
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 72px 64px 62px;
+    }
+
+    .name {
+      margin: 0;
+      font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+      font-size: clamp(54px, 6vw, 84px);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: 0.08em;
+    }
+
+    .name::after {
+      content: "";
+      display: block;
+      width: 42px;
+      height: 3px;
+      margin-top: 22px;
+      background: var(--gold-light);
+    }
+
+    .target-role {
+      max-width: 560px;
+      margin: 28px 0 0;
+      color: var(--gold-light);
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.55;
+      letter-spacing: 0.04em;
+    }
+
+    .value-line {
+      max-width: 620px;
+      margin: 20px 0 0;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 15px;
+      letter-spacing: 0.04em;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 28px;
+      margin-top: 42px;
+      padding: 0;
+      list-style: none;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 14px;
+    }
+
+    .contact-list li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .contact-list svg {
+      width: 17px;
+      height: 17px;
+      color: var(--gold-light);
+      flex: none;
+    }
+
+    .hero-photo {
+      position: relative;
+      min-height: 520px;
+      overflow: hidden;
+      background: #fff;
+      clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .hero-photo::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 8%;
+      z-index: 1;
+      width: 2px;
+      background: var(--gold-light);
+      transform: skewX(-8deg);
+      transform-origin: top;
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .print-button {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 10;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 17px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      color: #fff;
+      background: var(--navy-900);
+      box-shadow: 0 12px 30px rgba(3, 27, 48, 0.28);
+      cursor: pointer;
+      transition: transform 180ms ease, background 180ms ease;
+    }
+
+    .print-button:hover {
+      transform: translateY(-2px);
+      background: var(--navy-800);
+    }
+
+    .print-button svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 44px 48px;
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+
+    .metric {
+      position: relative;
+      padding: 0 28px;
+    }
+
+    .metric + .metric {
+      border-left: 1px solid #dfc89e;
+    }
+
+    .metric-value {
+      display: block;
+      color: var(--navy-900);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 52px;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .metric-value small {
+      margin-left: 3px;
+      font-family: inherit;
+      font-size: 19px;
+    }
+
+    .metric-title {
+      display: block;
+      margin-top: 14px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .metric-note {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .section {
+      padding: 58px 64px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-soft {
+      background: var(--soft);
+    }
+
+    .section-heading {
+      margin: 0 0 30px;
+      color: var(--navy-900);
+      font-size: 24px;
+      line-height: 1.3;
+      letter-spacing: 0.16em;
+    }
+
+    .section-heading::after {
+      content: "";
+      display: block;
+      width: 30px;
+      height: 2px;
+      margin-top: 11px;
+      background: var(--gold);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 60px;
+    }
+
+    .intro-copy p {
+      margin: 0;
+      color: #405363;
+      font-size: 15px;
+    }
+
+    .intro-copy p + p {
+      margin-top: 16px;
+    }
+
+    .strengths {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 34px;
+      row-gap: 24px;
+    }
+
+    .strength {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .strength-icon {
+      display: grid;
+      width: 30px;
+      height: 30px;
+      place-items: center;
+      color: var(--gold);
+      border: 1px solid rgba(201, 154, 74, 0.52);
+      border-radius: 50%;
+      font-family: Georgia, serif;
+      font-size: 14px;
+    }
+
+    .strength h3 {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .strength p {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.65;
+    }
+
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 40px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 10px;
+      bottom: 10px;
+      left: 151px;
+      width: 1px;
+      background: #d6bb88;
+    }
+
+    .job {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 46px;
+      position: relative;
+    }
+
+    .job::before {
+      content: "";
+      position: absolute;
+      top: 8px;
+      left: 145px;
+      width: 11px;
+      height: 11px;
+      border: 2px solid #fff;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 1px var(--gold);
+    }
+
+    .job-period {
+      color: #a87525;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .job-company {
+      margin: 0;
+      color: var(--navy-900);
+      font-size: 20px;
+      line-height: 1.4;
+    }
+
+    .job-role {
+      margin: 6px 0 0;
+      color: #405363;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .job-client {
+      margin: 8px 0 0;
+      color: var(--gold);
+      font-size: 13px;
+    }
+
+    .job-summary {
+      margin: 15px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .job-points {
+      display: grid;
+      gap: 6px;
+      margin: 15px 0 0;
+      padding: 0;
+      color: #405363;
+      font-size: 12px;
+      list-style: none;
+    }
+
+    .job-points li {
+      position: relative;
+      padding-left: 15px;
+    }
+
+    .job-points li::before {
+      content: "";
+      position: absolute;
+      top: 0.75em;
+      left: 0;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0;
+    }
+
+    .project {
+      position: relative;
+      padding: 0 24px;
+    }
+
+    .project:first-child {
+      padding-left: 0;
+    }
+
+    .project:last-child {
+      padding-right: 0;
+    }
+
+    .project + .project {
+      border-left: 1px solid #dfc89e;
+    }
+
+    .project-number {
+      display: block;
+      color: var(--navy-900);
+      font-family: Georgia, serif;
+      font-size: 44px;
+      line-height: 1;
+    }
+
+    .project h3 {
+      min-height: 70px;
+      margin: 13px 0 0;
+      color: var(--navy-900);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .project p {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    .project-tag {
+      display: inline-block;
+      margin-top: 14px;
+      color: #9a6a1e;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .capability-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 56px;
+    }
+
+    .capability-list {
+      display: grid;
+      gap: 13px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .capability-list li {
+      position: relative;
+      padding-left: 18px;
+      color: #405363;
+      font-size: 13px;
+    }
+
+    .capability-list li::before {
+      content: "";
+      position: absolute;
+      top: 0.72em;
+      left: 0;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .capability-list strong {
+      color: var(--navy-900);
+    }
+
+    .profile-facts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px 30px;
+    }
+
+    .fact {
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .fact-label {
+      display: block;
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+    }
+
+    .fact-value {
+      margin: 7px 0 0;
+      color: var(--navy-900);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .fact-note {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .personal-note {
+      grid-column: 1 / -1;
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer {
+      position: relative;
+      min-height: 270px;
+      display: flex;
+      align-items: center;
+      color: #fff;
+      background-color: var(--navy-950);
+      background-image:
+        linear-gradient(90deg, rgba(3, 27, 48, 0.88) 0%, rgba(3, 27, 48, 0.66) 52%, rgba(3, 27, 48, 0.2) 100%),
+        url("assets/footer-flow-lines.png");
+      background-position: center;
+      background-size: cover;
+    }
+
+    .footer-inner {
+      width: 100%;
+      padding: 46px 64px 54px;
+    }
+
+    .footer-title {
+      margin: 0;
+      color: var(--gold-light);
+      font-size: 24px;
+      letter-spacing: 0.16em;
+    }
+
+    .footer-title::after {
+      content: "";
+      display: block;
+      width: 30px;
+      height: 2px;
+      margin-top: 12px;
+      background: var(--gold-light);
+    }
+
+    .footer-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 50px;
+      margin: 34px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 14px;
+    }
+
+    .footer-contact li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-contact svg {
+      width: 18px;
+      height: 18px;
+      color: var(--gold-light);
+      flex: none;
+    }
+
+    .footer-note {
+      margin: 30px 0 0;
+      color: rgba(255, 255, 255, 0.62);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+    }
+
+    @media (max-width: 900px) {
+      .resume {
+        width: 100%;
+        margin: 0;
+      }
+
+      .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+      }
+
+      .hero-copy {
+        padding: 58px 36px 48px;
+      }
+
+      .hero-photo {
+        min-height: 480px;
+        clip-path: none;
+      }
+
+      .hero-photo::before {
+        display: none;
+      }
+
+      .metrics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px 0;
+        padding: 40px 20px;
+      }
+
+      .metric:nth-child(3) {
+        border-left: none;
+      }
+
+      .intro-grid,
+      .capability-grid {
+        grid-template-columns: 1fr;
+        gap: 42px;
+      }
+
+      .projects {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 38px;
+      }
+
+      .project:nth-child(3) {
+        padding-left: 0;
+        border-left: none;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .name {
+        font-size: 52px;
+      }
+
+      .target-role {
+        font-size: 20px;
+      }
+
+      .hero-photo {
+        min-height: 390px;
+      }
+
+      .section {
+        padding: 46px 24px;
+      }
+
+      .metrics,
+      .strengths,
+      .projects,
+      .profile-facts {
+        grid-template-columns: 1fr;
+      }
+
+      .metric {
+        padding: 0 12px 28px;
+      }
+
+      .metric + .metric {
+        padding-top: 28px;
+        border-top: 1px solid #dfc89e;
+        border-left: none;
+      }
+
+      .projects {
+        gap: 34px;
+      }
+
+      .project,
+      .project:first-child,
+      .project:last-child {
+        padding: 0 0 30px;
+        border-bottom: 1px solid #dfc89e;
+        border-left: none;
+      }
+
+      .project:last-child {
+        padding-bottom: 0;
+        border-bottom: none;
+      }
+
+      .project h3 {
+        min-height: auto;
+      }
+
+      .timeline::before {
+        left: 7px;
+      }
+
+      .job {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding-left: 28px;
+      }
+
+      .job::before {
+        left: 1px;
+      }
+
+      .footer-inner {
+        padding: 42px 24px 52px;
+      }
+
+      .footer-contact {
+        display: grid;
+        gap: 16px;
+      }
+
+      .print-button {
+        right: 14px;
+        bottom: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .print-button {
+        transition: none;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 10mm;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .resume {
+        width: 100%;
+        margin: 0;
+        box-shadow: none;
+      }
+
+      .print-button {
+        display: none;
+      }
+
+      .hero,
+      .metrics,
+      .section,
+      .job,
+      .project,
+      .footer {
+        break-inside: avoid;
+      }
+
+      .hero {
+        min-height: 390px;
+      }
+
+      .hero-photo {
+        min-height: 390px;
+      }
+
+      .hero-copy {
+        padding: 44px 40px;
+      }
+
+      .section {
+        padding: 38px 44px;
+      }
+
+      .footer {
+        min-height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="print-button" type="button" onclick="window.print()" aria-label="打印或导出PDF">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/>
+      <path d="M7 14h10v7H7z"/>
+    </svg>
+    打印 / PDF
+  </button>
+
+  <main class="resume">
+    <header class="hero">
+      <div class="hero-copy">
+        <h1 class="name">王晓燕</h1>
+        <p class="target-role">汽车媒介策划总监<br>汽车数字营销策略负责人</p>
+        <p class="value-line">15年+汽车数字媒介策略经验｜亿级预算｜品牌到成交全链路</p>
+        <ul class="contact-list" aria-label="联系方式">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.8a2 2 0 0 1-.45 2.11L8.07 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.84.55 2.8.68A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:18600365778">186 0036 5778</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg>
+            <a href="mailto:happyandlg@163.com">happyandlg@163.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            北京 · 朝阳
+          </li>
+        </ul>
+      </div>
+      <div class="hero-photo">
+        <img src="照片.jpg" alt="王晓燕个人照片">
+      </div>
+    </header>
+
+    <section class="metrics" aria-label="核心职业数据">
+      <div class="metric">
+        <span class="metric-value">15<small>年+</small></span>
+        <span class="metric-title">汽车数字媒介经验</span>
+        <p class="metric-note">长期深耕汽车互联网媒介策略与投放管理</p>
+      </div>
+      <div class="metric">
+        <span class="metric-value">亿<small>级</small></span>
+        <span class="metric-title">预算与比稿经验</span>
+        <p class="metric-note">多次参与年度重点项目及大型新车上市比稿</p>
+      </div>
+      <div class="metric">
+        <span class="metric-value">200<small>元/CPL</small></span>
+        <span class="metric-title">优秀线索成本</span>
+        <p class="metric-note">荣放奥运体育营销项目实现品牌与获客闭环</p>
+      </div>
+      <div class="metric">
+        <span class="metric-value">4<small>大品牌</small></span>
+        <span class="metric-title">长期服务经验</span>
+        <p class="metric-note">一汽丰田、北京现代、北京奔驰、斯巴鲁</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <h2 class="section-heading">个人简介</h2>
+          <p>拥有15年以上汽车数字媒介营销经验，长期深耕媒介购买、策略规划、平台资源整合、投放管理与效果优化。熟悉合资、豪华、头部日系及个性化汽车品牌传播逻辑。</p>
+          <p>2015年至今任职日本博报堂（北京数字营销公司），长期服务一汽丰田，深度参与年度媒介策略、重点车型上市、汽车垂媒投放、区域获客、线索运营与来店转化。</p>
+          <p>能够从客户经营目标出发，将品牌传播、媒体资源、用户路径和转化目标整合为可执行、可落地、可复盘的媒介策略方案。</p>
+        </div>
+        <div>
+          <h2 class="section-heading">核心优势</h2>
+          <div class="strengths">
+            <article class="strength">
+              <span class="strength-icon">01</span>
+              <div><h3>汽车媒介策略能力</h3><p>理解车型生命周期、购车决策链路与主机厂媒介运作机制。</p></div>
+            </article>
+            <article class="strength">
+              <span class="strength-icon">02</span>
+              <div><h3>全链路闭环营销</h3><p>构建曝光、种草、留资、来店、成交的完整用户路径。</p></div>
+            </article>
+            <article class="strength">
+              <span class="strength-icon">03</span>
+              <div><h3>亿级预算比稿经验</h3><p>覆盖荣放、bZ新能源、亚洲龙等重点车型与年度项目。</p></div>
+            </article>
+            <article class="strength">
+              <span class="strength-icon">04</span>
+              <div><h3>全平台资源整合</h3><p>熟悉综合平台、内容社交平台及汽车垂媒资源打法。</p></div>
+            </article>
+            <article class="strength">
+              <span class="strength-icon">05</span>
+              <div><h3>复杂项目推进</h3><p>贯通策略、资源、排期、上线、监测、复盘全流程。</p></div>
+            </article>
+            <article class="strength">
+              <span class="strength-icon">06</span>
+              <div><h3>AI与数字化应用</h3><p>将AI、Power BI与飞书多维表格用于分析与营销协同。</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <h2 class="section-heading">工作经历</h2>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-period">2015年至今</div>
+          <div>
+            <h3 class="job-company">日本博报堂（北京数字营销公司）</h3>
+            <p class="job-role">汽车媒介策划 / 高级媒介策划 / 媒介策划负责人</p>
+            <p class="job-client">服务客户：一汽丰田、斯巴鲁等</p>
+            <p class="job-summary">长期负责汽车品牌年度数字媒介策略、平台资源整合、重点车型上市传播、区域媒介投放、线索运营及项目执行管理。</p>
+            <ul class="job-points">
+              <li>参与一汽丰田年度数字媒介策略规划，围绕经营目标、车型销售节奏与竞争环境制定资源组合和执行路径。</li>
+              <li>参与荣放、bZ新能源、亚洲龙等重点车型新车上市及年度大型比稿，覆盖亿级体量媒介与整合营销预算。</li>
+              <li>整合汽车之家、懂车帝、易车及字节、腾讯、阿里、百度、小红书、微博、B站等平台资源。</li>
+              <li>推动奕泽 IZOA 创新营销获长城奖；荣放奥运项目实现约200元/CPL；推动斯巴鲁小红书营销破冰。</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-period">2010—2015年</div>
+          <div>
+            <h3 class="job-company">北京海润广告有限公司</h3>
+            <p class="job-role">汽车媒介策划 / 媒介执行 / 项目执行</p>
+            <p class="job-client">服务客户：北京现代、北京奔驰等</p>
+            <p class="job-summary">参与汽车品牌数字媒介策略规划、资源采买、投放执行与效果复盘，积累豪华及合资汽车品牌客户服务经验。</p>
+            <ul class="job-points">
+              <li>参与北京奔驰全新 C 级中国量产上市传播，与腾讯游戏资源独家定制游戏化互动营销项目。</li>
+              <li>协同客户、媒体和内部团队，保障素材、排期、上线、监测与结案顺利完成。</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="job-period">2010年以前</div>
+          <div>
+            <h3 class="job-company">大型企业会展 / 论坛</h3>
+            <p class="job-role">营销总监</p>
+            <p class="job-summary">早期从事交通行业大型企业会展及论坛项目营销，积累大型活动策划、供应商协同和项目统筹经验。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-heading">代表项目</h2>
+      <div class="projects">
+        <article class="project">
+          <span class="project-number">01</span>
+          <h3>一汽丰田奕泽 IZOA<br>新媒体创新营销项目</h3>
+          <p>与微信生态定制社交触发产品，将车型传播前置到用户高频输入与对话场景，实现曝光、兴趣触发到线索收集闭环。</p>
+          <span class="project-tag">长城奖获奖案例 · 2018</span>
+        </article>
+        <article class="project">
+          <span class="project-number">02</span>
+          <h3>一汽丰田荣放<br>奥运体育 IP 营销</h3>
+          <p>整合腾讯朋友圈、腾讯体育官方账号及体育明星资源，借势体育热点提升车型好感并承接销售线索。</p>
+          <span class="project-tag">线索成本约 200元/CPL</span>
+        </article>
+        <article class="project">
+          <span class="project-number">03</span>
+          <h3>北京奔驰全新 C 级<br>腾讯游戏化互动项目</h3>
+          <p>将车型信息、新车上市内容与腾讯游戏互动玩法结合，吸引年轻用户参与并引导留资。</p>
+          <span class="project-tag">新车上市 · 2014</span>
+        </article>
+        <article class="project">
+          <span class="project-number">04</span>
+          <h3>斯巴鲁小红书<br>汽车品牌营销破冰</h3>
+          <p>推动品牌品专、话题及互动营销落地，探索小红书品牌阵地建设与内容种草，形成社媒创新案例。</p>
+          <span class="project-tag">新阵地破冰 · 2023</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="capability-grid">
+        <div>
+          <h2 class="section-heading">媒介平台与工具能力</h2>
+          <ul class="capability-list">
+            <li><strong>综合互联网平台：</strong>字节系、腾讯系、阿里系、百度系</li>
+            <li><strong>社交内容平台：</strong>小红书、微博、B站、抖音、头条</li>
+            <li><strong>汽车垂直媒体：</strong>汽车之家、懂车帝、易车</li>
+            <li><strong>区域与经销商协同：</strong>区域获客、地方车展、探店导购、线索收集、来店促进</li>
+            <li><strong>数据与创作工具：</strong>Power BI、Excel、飞书多维表格、AI大模型、短视频、海报及企业UI辅助设计</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="section-heading">教育、认证与个人视角</h2>
+          <div class="profile-facts">
+            <div class="fact">
+              <span class="fact-label">教育背景</span>
+              <p class="fact-value">湖北工业大学</p>
+              <p class="fact-note">企业管理 · 本科 · 2000—2004年</p>
+            </div>
+            <div class="fact">
+              <span class="fact-label">专业认证</span>
+              <p class="fact-value">数字媒介营销认证</p>
+              <p class="fact-note">百度搜索、小红书营销、字节信息流广告</p>
+            </div>
+            <div class="fact">
+              <span class="fact-label">汽车用户视角</span>
+              <p class="fact-value">BMW App 车主社区 KOC</p>
+              <p class="fact-note">账号等级 V13，分享用车体验与汽车生活方式</p>
+            </div>
+            <div class="fact">
+              <span class="fact-label">个人特质</span>
+              <p class="fact-value">开放 · 进取 · 敢于挑战</p>
+              <p class="fact-note">滑雪、冲浪、高尔夫、网球及旅行探索</p>
+            </div>
+            <p class="personal-note">兼具汽车行业从业者、汽车爱好者与真实车主用户视角，持续关注数字营销、AI工具及新兴商业趋势。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <h2 class="footer-title">联系我</h2>
+        <ul class="footer-contact">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.8a2 2 0 0 1-.45 2.11L8.07 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.84.55 2.8.68A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:18600365778">186 0036 5778</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg>
+            <a href="mailto:happyandlg@163.com">happyandlg@163.com</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            北京 · 朝阳
+          </li>
+        </ul>
+        <p class="footer-note">期待以策略、资源整合与高效执行，为汽车品牌创造可衡量的增长价值</p>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
